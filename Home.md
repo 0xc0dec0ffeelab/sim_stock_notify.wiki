@@ -8,3 +8,10 @@
 用戶對特定股票訂閱「X% 變化 / Y 分鐘內」的條件；
 
 若符合條件，發送即時通知（可配合 Redis + SignalR）。
+
+
+| 技術 | 功能
+| -- | --
+| TimescaleDB | 儲存價格序列資料
+| Redis Pub/Sub + SignalR | 即時通知用戶
+
