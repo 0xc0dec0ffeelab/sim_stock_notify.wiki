@@ -1,3 +1,4 @@
+## 股價
 如果你只需要保留 `symbol`（股票代碼）、`price`（股價）和 `ts`（時間戳），可以使用以下的 SQL 語句來建立資料表：
 
 ```sql
@@ -13,7 +14,7 @@ CREATE TABLE IF NOT EXISTS stock_prices (
 SELECT create_hypertable('stock_ticks', 'ts');
 ```
 
-### 欄位解釋：
+- 欄位解釋：
 
 1. **`symbol VARCHAR(10) NOT NULL`**
 
@@ -34,3 +35,15 @@ SELECT create_hypertable('stock_ticks', 'ts');
 
    * 組合唯一約束，保證同一個 `symbol`（股票代碼）在同一個 `ts`（時間戳）下只能有一筆紀錄。
 
+
+
+## 訂閱
+
+```sql
+CREATE TABLE subscriptions (
+    user_id TEXT,
+    stock_id TEXT,
+    x_percent NUMERIC,
+    y_minutes INT
+);
+```
