@@ -9,6 +9,10 @@ CREATE TABLE IF NOT EXISTS stock_prices (
 );
 ```
 
+```sql
+SELECT create_hypertable('stock_ticks', 'ts');
+```
+
 ### 欄位解釋：
 
 1. **`symbol VARCHAR(10) NOT NULL`**
