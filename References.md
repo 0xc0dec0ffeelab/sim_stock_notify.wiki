@@ -1,0 +1,1 @@
+[Video: Mastering SignalR: Build Your Own Stock Price Dashboard](https://www.youtube.com/watch?v=DTfqqe7NgMQ)
