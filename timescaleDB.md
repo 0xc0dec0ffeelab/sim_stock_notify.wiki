@@ -58,3 +58,4 @@ CREATE TABLE users (
     created_at TIMESTAMPTZ DEFAULT now()
 );
 ```
+> pgcrypto 或 uuid-ossp 產生 UUID。
