@@ -47,3 +47,14 @@ CREATE TABLE subscriptions (
     y_minutes INT
 );
 ```
+
+
+## 註冊/登入
+```sql
+CREATE TABLE users (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    username TEXT NOT NULL UNIQUE,
+    password_hash TEXT NOT NULL,
+    created_at TIMESTAMPTZ DEFAULT now()
+);
+```
