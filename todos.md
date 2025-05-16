@@ -1,4 +1,10 @@
 ## scalability
 redis-cluster
 ## security
-jwt
+jwt/cookie
+
+## Cache
+redis cache strategies
+
+## HA
+failover
