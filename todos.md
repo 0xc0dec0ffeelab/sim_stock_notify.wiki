@@ -3,8 +3,8 @@ redis-cluster
 ## security
 jwt/cookie
 
-## Cache
+## cache
 redis cache strategies
 
-## HA
+## high availability
 failover
