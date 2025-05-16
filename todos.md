@@ -1,7 +1,8 @@
 ## scalability
 redis-cluster
 ## security
-jwt/cookie
+- jwt/cookie
+- password vault?
 
 ## cache
 redis cache strategies
