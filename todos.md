@@ -1,7 +1,8 @@
 ## scalability
 redis-cluster
 ## security
-- jwt/cookie
+- https
+- cookie
 - password vault?
 - Dockerfile
 
