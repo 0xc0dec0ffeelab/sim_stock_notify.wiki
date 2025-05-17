@@ -5,6 +5,7 @@ redis-cluster
 - cookie
 - password vault?
 - Dockerfile
+- nginx health check
 
 ## cache
 redis cache strategies
