@@ -1,1 +1,2 @@
-[Video: Mastering SignalR: Build Your Own Stock Price Dashboard](https://www.youtube.com/watch?v=DTfqqe7NgMQ)
+[Video: Mastering SignalR: Build Your Own Stock Price Dashboard](https://www.youtube.com/watch?v=DTfqqe7NgMQ) \
+[basic-redis-chat-app-demo-dotnet](https://github.com/redis-developer/basic-redis-chat-app-demo-dotnet)
