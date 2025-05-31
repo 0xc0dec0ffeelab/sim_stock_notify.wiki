@@ -1,6 +1,7 @@
 ## chat
 - user online/offline status
 - chat messages paging + load more (frontend)
+- cache messages (initially)
 
 
 ## scalability
